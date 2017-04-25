@@ -7,5 +7,10 @@
 5. html，html5，css，css3，js，AJAX,对应的常用框架
 6. android,对应的常用框架,设计模式
 7. DB及常用工具
+8. 微信公众号
+9. 小程序
+10.H5小游戏
+11.混合框架 reactNative，Hbuilder
+
 
 
