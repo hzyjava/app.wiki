@@ -9,8 +9,8 @@
 7. DB及常用工具
 8. 微信公众号
 9. 小程序
-10.H5小游戏
-11.混合框架 reactNative，Hbuilder
+10. H5小游戏
+11. 混合框架 reactNative，Hbuilder
 
 
 
