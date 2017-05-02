@@ -14,7 +14,7 @@
 
 顶部和底部tab：
 
-图片和文字在同一行居中显示：
+图片和文字在同一行居中，图片在左 文字右 显示：
 <h1 class="tit-sk">总收款(元)</h1>
 h1.tit-sk:before {
 	position: absolute;
