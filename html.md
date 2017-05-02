@@ -14,6 +14,19 @@
 
 顶部和底部tab：
 
+图片和文字在同一行居中显示：
+<h1 class="tit-sk">总收款(元)</h1>
+h1.tit-sk:before {
+	position: absolute;
+	left: 0px;
+	top: 3px;
+	content: "";
+	width: 13px;
+	height: 12px;
+	background-image: url(../images/icon-sk.png);
+	background-size: cover;
+}
+
 
 
 
