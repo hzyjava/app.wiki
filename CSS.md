@@ -201,6 +201,56 @@ div.desc {
 
 CSS3中属性的透明度是 opacity  0到1 越来越不透明
 
+背景剪裁
+#example1 { 
+    border: 10px dotted black; 
+    padding: 35px; 
+    background: yellow; 
+    background-clip: content-box; 
+}
+
+以下 div 容器内的文本无法完全显示，可以看到它被裁剪了。
+
+div 使用 "text-overflow:ellipsis":
+This is some long text that will not fit in the box
+
+div 使用 "text-overflow:clip":
+This is some long text that 
+
+阴影  左 上 模糊度  颜色
+text-shadow: 15px 25px 15px #FF0000;
+
+文本不会换行，文本会在在同一行上继续，直到遇到 <br> 标签为止。//white-space: nowrap;
+
+        white-space:nowrap; 
+	width:100%; 
+	overflow:hidden; 
+
+或者换行
+        width:100%; 
+	border:1px solid #000000;
+	word-break:break-all;
+
+自定义喜欢的字体
+@font-face
+{
+	font-family: myFirstFont;
+	src: url('Sansation_Light.ttf')
+               ,url(sansation_light.woff)
+		,url('Sansation_Light.eot'); /* IE9 */
+}
+
+div
+{
+	font-family:myFirstFont;
+}
+
+
+
+
+
+
+
 
 
 
