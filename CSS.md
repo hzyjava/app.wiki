@@ -36,6 +36,139 @@
 
 推荐第三点和第二点解决清除浮动方法
 
+背景：
+background-image:url('img_tree.png');/*图片平铺，占满*/
+background-repeat:no-repeat;/*不重复*/
+background-position:right top;/*背景图片位置靠 右 在上*/
+简写：
+background:#ffffff url('img_tree.png') no-repeat right top;
+
+文本对齐方式：
+text-align:right;/*靠右边*/
+text-align:justify;/*每一行被展开为宽度相等，左，右外边距是对齐（如杂志和报纸）。*/
+text-decoration:none;/*删除链接的下划线*/
+
+h1 {text-decoration:overline;}/*上下划线显示*/
+h2 {text-decoration:line-through;}/*中间下划线显示 如划线的价格*/
+h3 {text-decoration:underline;}/*下下划线显示*/
+/*转化为大写，小写，首字母大写*/
+p.uppercase {text-transform:uppercase;}
+p.lowercase {text-transform:lowercase;}
+p.capitalize {text-transform:capitalize;}
+/*文本缩进属性是用来指定文本的第一行的缩进*/
+text-indent:50px;
+
+字体像素
+16px=1em
+px/16=em
+
+a:link {color:#000000;text-decoration:none;background-color:#B2FF99;}      /* 未访问链接*/
+a:visited {color:#00FF00;text-decoration:none;background-color:#B2FF99;}  /* 已访问链接 */
+a:hover {color:#FF00FF;text-decoration:none;background-color:#B2FF99;}  /* 鼠标移动到链接上 */
+a:active {color:#0000FF;text-decoration:none;background-color:#B2FF99;}  /* 鼠标点击时 */
+
+a:hover 必须在 a:link 和 a:visited 之后
+a:active 必须跟在 a:hover后面
+
+ul
+{
+	list-style-type:none;/*list-style-type:none - 移除列表前小标志*/
+	padding:0px;
+	margin:0px;
+}
+ul li
+{
+	background-image:url(sqpurple.gif);
+	background-repeat:no-repeat;
+	background-position:0px 5px; 
+	padding-left:14px;
+}
+
+
+    ul:
+        设置列表样式类型为没有删除列表项标记
+        设置填充和边距0px（浏览器兼容性）
+    ul中所有li:
+        设置图像的URL，并设置它只显示一次（无重复）
+        您需要的定位图像位置（左0px和上下5px）
+        用padding-left属性把文本置于列表中
+
+
+    margin:25px 50px 75px 100px;
+        上边距为25px
+        右边距为50px
+        下边距为75px
+        左边距为100px
+
+    margin:25px 50px 75px;
+        上边距为25px
+        左右边距为50px
+        下边距为75px
+
+    margin:25px 50px;
+        上下边距为25px
+        左右边距为50px
+
+    margin:25px;
+        所有的4个边距都是25px
+
+
+ padding:25px 50px 75px 100px;
+
+    上填充为25px
+    右填充为50px
+    下填充为75px
+    左填充为100px
+
+  padding:25px 50px 75px;
+
+    上填充为25px
+    左右填充为50px
+    下填充为75px
+
+  padding:25px 50px;
+
+    上下填充为25px
+    左右填充为50px
+
+  padding:25px;
+
+    所有的填充都是25px
+
+
+h1,h2,p
+{
+color:green;
+}
+
+隐藏元素 - display:none或visibility:hidden
+visibility:hidden可以隐藏某个元素，但隐藏的元素仍需占用与未隐藏之前一样的空间
+
+块元素是一个元素，占用了全部宽度，在前后都是换行符。
+
+块元素的例子：
+
+    <h1>
+    <p>
+    <div>
+
+内联元素只需要必要的宽度，不强制换行。
+
+内联元素的例子：
+
+    <span>
+    <a>
+
+
+
+
+
+
+
+
+
+
+
 base.css应用
 
 /*
