@@ -159,6 +159,47 @@ visibility:hidden可以隐藏某个元素，但隐藏的元素仍需占用与未
     <span>
     <a>
 
+/*图片廊*/
+div.img {
+    margin: 5px;
+    border: 1px solid #ccc;
+    float: left;
+    width: 48%;
+}
+
+
+
+div.img img {
+    width: 100%;
+    height: auto;
+}
+
+div.desc {
+    padding: 15px;
+    text-align: center;
+}
+
+
+<div class="responsive">
+  <div class="img">
+    <a target="_blank" href="http://static.runoob.com/images/demo/demo1.jpg">
+      <img src="http://static.runoob.com/images/demo/demo1.jpg" alt="图片文本描述" width="300" height="200">
+    </a>
+    <div class="desc">这里添加图片文本描述</div>
+  </div>
+</div>
+ 
+<div class="responsive">
+  <div class="img">
+    <a target="_blank" href="http://static.runoob.com/images/demo/demo2.jpg">
+      <img src="http://static.runoob.com/images/demo/demo2.jpg" alt="图片文本描述" width="300" height="200">
+    </a>
+    <div class="desc">这里添加图片文本描述</div>
+  </div>
+</div>
+
+
+CSS3中属性的透明度是 opacity  0到1 越来越不透明
 
 
 
