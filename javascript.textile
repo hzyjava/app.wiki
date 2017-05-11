@@ -289,7 +289,34 @@ console.log("明天："+GetDateStr(1));
 console.log("后天："+GetDateStr(2));  
 console.log("一月后："+GetDateStr(30));  
 console.log("三月后："+GetDateStr(90));  
-console.log("半年后："+GetDateStr(180));   
+console.log("半年后："+GetDateStr(180));  
+
+2015-03-12 12:00 转换成标准时间 Thu Mar 19 2015 12:00:00 GMT+0800 (中国标准时间)
+
+var parserDate = function (date) {  
+    var t = Date.parse(date);  
+    if (!isNaN(t)) {  
+        return new Date(Date.parse(date.replace(/-/g, "/")));  
+    } else {  
+        return new Date();  
+    }  
+};
+
+Date()返回格式  Thu Mar 19 2015 12:00:00 GMT+0800 (中国标准时间)
+现在转化为：2015-03-19 12:00
+
+var formatDateTime = function (date) {  
+    var y = date.getFullYear();  
+    var m = date.getMonth() + 1;  
+    m = m < 10 ? ('0' + m) : m;  
+    var d = date.getDate();  
+    d = d < 10 ? ('0' + d) : d;  
+    var h = date.getHours();  
+    var minute = date.getMinutes();  
+    minute = minute < 10 ? ('0' + minute) : minute;  
+    return y + '-' + m + '-' + d+' '+h+':'+minute;  
+};  
+
 
 /*时间戳 转化 日期*/
 
