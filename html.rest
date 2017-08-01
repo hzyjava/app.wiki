@@ -1,0 +1,89 @@
+# html相关
+1. 微信版
+* 微信版标题栏赋值：document.title = "";
+
+遮罩：
+
+横向滑动：
+
+列表：
+
+轮播图
+
+标题栏：
+
+顶部和底部tab：
+
+图片和文字在同一行居中，图片在左 文字右 显示：
+<h1 class="tit-sk">总收款(元)</h1>
+h1.tit-sk:before {
+	position: absolute;
+	left: 0px;
+	top: 3px;
+	content: "";
+	width: 13px;
+	height: 12px;
+	background-image: url(../images/icon-sk.png);
+	background-size: cover;
+}
+
+
+
+
+页面跳转：
+
+加减控件：
+
+复选框：
+
+关闭页面：
+
+css动画效果，回弹，点击效果，遮罩，自定义控件，弹窗，启动页，手势指南。
+
+pop弹窗
+
+#pop_div{
+				overflow: hidden;height: 275px; width:287px;left: 50%;margin-left: -143.5px;top: 50%;margin-top: -159.5px;
+			}
+
+.mask_pop_div {
+				position: fixed;
+				left: 0;
+				top: 0;
+				background: rgba(0, 0, 0, 0.4);
+				width: 100%;
+				height: 100%;
+				z-index: 999999;
+				overflow: hidden;
+				display: none;
+			}
+
+.scaleshow {
+				visibility: visible;
+			}
+
+<div id="Receive" >马上领取 </div>
+<div id="pop_div" style="" >立即领取</div>
+<div class="mask_pop_div "></div>
+
+
+
+//弹窗显示隐藏
+		var pop = {
+			show: function(ele, mask) {
+				mask.style.display = "block";
+				ele.classList.add('scaleshow')
+				ele.classList.remove('dispn')
+				ele.classList.add('dispb')
+			},
+			hide: function(ele, mask) {
+				if(mask) {
+					mask.style.display = "none";
+				}
+				ele.classList.remove('dispb')
+				ele.classList.add('dispn')
+				ele.classList.remove('scaleshow')
+			}
+		}
+
+pop.show(pop_div, mask_pop_div);
